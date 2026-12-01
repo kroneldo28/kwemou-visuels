@@ -19,5 +19,9 @@ Journal tenu par la tâche programmée « Publications LinkedIn IEA ». Une vari
 - Avec texte (5) : 04, 08, 09, 14, 16 déc. Photo seule (10) : 02, 03, 05, 06, 07, 10, 11, 12, 13, 15 déc.
 - Horaires demandés par Madelle : profil 7h30, page 9h42. Signature « Madelle ».
 
+## Hors test — série « La vérité sur le cash-flow » (lundis 7, 14, 21, 28 déc 2026)
+- 4 posts en plus du fil quotidien, tous avec texte incrusté (pastille « CASH-FLOW · n/4 »).
+- Horaire : profil 12h00, page 13h42 (les créneaux 7h30 / 9h42 du lundi sont déjà pris). À ne pas compter dans le test texte vs photo ni dans un test d'horaire.
+
 ## Décisions retenues
 (aucune pour l'instant)
