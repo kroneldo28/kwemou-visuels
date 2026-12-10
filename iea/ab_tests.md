@@ -25,3 +25,10 @@ Journal tenu par la tâche programmée « Publications LinkedIn IEA ». Une vari
 
 ## Décisions retenues
 (aucune pour l'instant)
+
+## Cycle 3 (17–31/12/2026) : texte sur l'image vs photo seule (suite)
+
+- Avec texte (6) : 17, 18, 21, 28, 30, 31/12.
+- Photo seule (9) : 19, 20, 22, 23, 24, 25, 26, 27, 29/12.
+- Nouveauté : photos du dossier « Photos Freestyle » (photos de téléphone récentes, scènes de vie : restaurant, notaire, rue, Noël) au lieu du shooting pro de mars. À comparer avec les cycles 1 et 2 : est-ce que le côté spontané fait mieux que les photos posées ?
+- Lecture à faire à partir du 05/01/2027, en même temps que le bilan du cycle 2.
