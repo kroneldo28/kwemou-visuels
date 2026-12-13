@@ -32,3 +32,7 @@ Journal tenu par la tâche programmée « Publications LinkedIn IEA ». Une vari
 - Photo seule (9) : 19, 20, 22, 23, 24, 25, 26, 27, 29/12.
 - Nouveauté : photos du dossier « Photos Freestyle » (photos de téléphone récentes, scènes de vie : restaurant, notaire, rue, Noël) au lieu du shooting pro de mars. À comparer avec les cycles 1 et 2 : est-ce que le côté spontané fait mieux que les photos posées ?
 - Lecture à faire à partir du 05/01/2027, en même temps que le bilan du cycle 2.
+
+## Hors test — série Immo Mastery (14 → 31/12/2026, programmée le 13/12)
+- 18 posts ajoutés depuis la file du Cockpit, en plus du fil quotidien : profil 8h00, page 10h12 (créneaux 7h30 / 9h42 déjà pris).
+- Tous en photo seule (pas de texte incrusté), photos des dossiers Boris mars 2026, avril 2024 et Freestyle. À exclure du test texte vs photo et de tout test d'horaire.
