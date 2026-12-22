@@ -24,7 +24,7 @@ Journal tenu par la tâche programmée « Publications LinkedIn IEA ». Une vari
 - Horaire : profil 12h00, page 13h42 (les créneaux 7h30 / 9h42 du lundi sont déjà pris). À ne pas compter dans le test texte vs photo ni dans un test d'horaire.
 
 ## Décisions retenues
-(aucune pour l'instant)
+- 22/12/2026 (provisoire, à confirmer au bilan du 05/01/2027) : photo seule par défaut sur le fil quotidien ; texte sur l'image seulement pour un chiffre fort ou une série numérotée. Raison : sur les posts quotidiens publiés du 25/11 au 19/12, la photo seule ne fait pas moins bien que le texte incrusté (profil : 534 impressions médianes contre 320 ; page : 4,4 % d'engagement contre 3,6 %), sur de petits échantillons (11 contre 14) et avec des sujets différents, donc sans preuve forte.
 
 ## Cycle 3 (17–31/12/2026) : texte sur l'image vs photo seule (suite)
 
@@ -36,3 +36,9 @@ Journal tenu par la tâche programmée « Publications LinkedIn IEA ». Une vari
 ## Hors test — série Immo Mastery (14 → 31/12/2026, programmée le 13/12)
 - 18 posts ajoutés depuis la file du Cockpit, en plus du fil quotidien : profil 8h00, page 10h12 (créneaux 7h30 / 9h42 déjà pris).
 - Tous en photo seule (pas de texte incrusté), photos des dossiers Boris mars 2026, avril 2024 et Freestyle. À exclure du test texte vs photo et de tout test d'horaire.
+
+## Bilan Analytics au 22/12/2026 (fin de l'essai gratuit)
+- Posts publiés du 24/11 au 22/12 (profil + page, toutes séries) : 94 posts, 25 229 impressions, 400 interactions, 1,6 % d'engagement. Soit environ 270 impressions par post, contre environ 1 180 sur la base de référence (36 posts, 42 570 impressions, 3,4 %). Attention : la base mêlait peut-être des posts publiés hors Planable ; la comparaison est indicative.
+- Par série (impressions moyennes par post, profil / page) : fil quotidien 565 / 109 ; série cash-flow 374 / 139 ; Patrimoware 329 / 114 ; Immo Mastery 141 / 68. Le fil quotidien reste le plus vu ; les séries ajoutées ont fait passer le profil à 2 à 4 posts par jour et diluent la portée.
+- Meilleurs posts profil : « Je ne savais pas que c'était possible » (25/11, 2 700), posts restaurant (19/12, 2 216), « Elle gagnait 2 000 € net » (10/12, 1 051). Moins bons : comptes à rebours du workshop J-2 et J-3 (110 et 119), récit de podcast (04/12, 154).
+- Abonnés : profil 14 444, page 2 903 (17 347 cumulés, contre 17 162 dans la base).
